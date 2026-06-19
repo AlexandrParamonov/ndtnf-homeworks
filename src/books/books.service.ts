@@ -1,14 +1,9 @@
 import { Injectable } from '@nestjs/common';
-type Book = {
-  id: number;
-  title: string;
-  description: string;
-  authors: string;
-};
+import type { Book } from './entities/book.entity';
 
 @Injectable()
 export class BooksService {
-  private books: Book[] = [
+  private readonly books: Book[] = [
     {
       id: 1,
       title: 'War and Peace',
